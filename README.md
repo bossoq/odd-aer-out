@@ -13,6 +13,7 @@
 *** for contributors-url, forks-url, etc. This is an optional, concise syntax you may use.
 *** https://www.markdownguide.org/basic-syntax/#reference-style-links
 -->
+
 [![Contributors][contributors-shield]][contributors-url]
 [![Forks][forks-shield]][forks-url]
 [![Stargazers][stars-shield]][stars-url]
@@ -67,6 +68,7 @@
 </details>
 
 <!-- ABOUT THE PROJECT -->
+
 ## About The Project
 
 [![Product Name Screen Shot][product-screenshot]](https://odd-aer-out.bossoq.live)
@@ -77,17 +79,18 @@
 
 This project use the follow frameworks:
 
-* [Tailwindcss](https://tailwindcss.com/)
-* [Sveltekit](https://kit.svelte.dev/)
+- [Tailwindcss](https://tailwindcss.com/)
+- [Sveltekit](https://kit.svelte.dev/)
 
 <!-- GETTING STARTED -->
+
 ## Getting Started
 
 To get a local copy up and running follow these simple steps.
 
 ### Prerequisites
 
-* Node
+- Node
 
   ```sh
   brew install node
@@ -108,12 +111,24 @@ To get a local copy up and running follow these simple steps.
    yarn run dev
    ```
 
+### Deploy to Cloudflare Pages
+
+The site is fully prerendered with `@sveltejs/adapter-static`. Pages settings:
+
+| Setting | Value |
+| --- | --- |
+| Build command | `yarn build` |
+| Build output directory | `build` |
+| Node version | read from `.node-version` (or set env `NODE_VERSION=26`) |
+
 <!-- ROADMAP -->
+
 ## Roadmap
 
 See the [open issues](https://github.com/bossoq/odd-aer-out/issues) for a list of proposed features (and known issues).
 
 <!-- To Do -->
+
 ## To Do
 
 - [x] Deduct Points on clicking "เ"
@@ -123,6 +138,7 @@ See the [open issues](https://github.com/bossoq/odd-aer-out/issues) for a list o
 - [ ] Add Multi Player Mode
 
 <!-- CONTRIBUTING -->
+
 ## Contributing
 
 Contributions are what make the Market Statistics, inspire, and create. Any contributions you make are **greatly appreciated**.
@@ -134,6 +150,7 @@ Contributions are what make the Market Statistics, inspire, and create. Any cont
 5. Open a Pull Request
 
 <!-- CONTACT -->
+
 ## Contact
 
 K. Wajakajornrit - [@bossssoq](https://twitter.com/bossssoq) - kittipos@picturo.us
@@ -141,13 +158,15 @@ K. Wajakajornrit - [@bossssoq](https://twitter.com/bossssoq) - kittipos@picturo.
 Project Link: [https://github.com/bossoq/odd-aer-out](https://github.com/bossoq/odd-aer-out)
 
 <!-- ACKNOWLEDGEMENTS -->
+
 ## Acknowledgements
 
-* [Tailwindcss](https://tailwindcss.com/)
-* [Sveltekit](https://kit.svelte.dev/)
+- [Tailwindcss](https://tailwindcss.com/)
+- [Sveltekit](https://kit.svelte.dev/)
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
+
 [contributors-shield]: https://img.shields.io/github/contributors/bossoq/odd-aer-out.svg?style=for-the-badge
 [contributors-url]: https://github.com/bossoq/odd-aer-out/graphs/contributors
 [forks-shield]: https://img.shields.io/github/forks/bossoq/odd-aer-out.svg?style=for-the-badge

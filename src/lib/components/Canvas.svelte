@@ -2,7 +2,7 @@
   import { createEventDispatcher, onMount } from 'svelte'
   import { fly } from 'svelte/transition'
   import Konva from 'konva'
-  import { aerAns, darkTheme } from '$lib/store'
+  import { aerAns, darkTheme } from '#lib/store.ts'
   export let txtArr: string[]
   export let idx: number
   export let highlightAns = null
@@ -23,6 +23,7 @@
     })
 
     layer = new Konva.Layer()
+    const texts = () => layer.getChildren() as Konva.Shape[]
     stage.add(layer)
 
     const text0 = new Konva.Text({
@@ -116,8 +117,8 @@
     }
     window.addEventListener('resize', eventResizeHandler)
 
-    darkTheme.subscribe((value) => {
-      layer.getChildren().forEach((text) => {
+    const unsubscribeTheme = darkTheme.subscribe((value) => {
+      texts().forEach((text) => {
         text.setAttr('fill', value ? '#fff' : '#000')
       })
       layer.batchDraw()
@@ -134,12 +135,12 @@
             highlightWrong === idx
               ? '#d97706'
               : highlightAns === idx
-              ? $darkTheme
-                ? '#99f6e4'
-                : '#115e59'
-              : $darkTheme
-              ? '#fff'
-              : '#000'
+                ? $darkTheme
+                  ? '#99f6e4'
+                  : '#115e59'
+                : $darkTheme
+                  ? '#fff'
+                  : '#000'
         })
       }
       layer.batchDraw()
@@ -147,11 +148,11 @@
     ;['tap', 'click'].forEach((event) => {
       layer.on(event, (e) => {
         if (e.target.index === $aerAns) {
-          layer.getChildren()[e.target.index].setAttr('fill', $darkTheme ? '#99f6e4' : '#115e59')
+          texts()[e.target.index].setAttr('fill', $darkTheme ? '#99f6e4' : '#115e59')
           dispatch('true')
         } else {
-          layer.getChildren()[e.target.index].setAttr('fill', '#d97706')
-          layer.getChildren()[$aerAns].setAttr('fill', $darkTheme ? '#99f6e4' : '#115e59')
+          texts()[e.target.index].setAttr('fill', '#d97706')
+          texts()[$aerAns].setAttr('fill', $darkTheme ? '#99f6e4' : '#115e59')
           dispatch('false')
         }
         dispatch('answer')
@@ -159,11 +160,20 @@
     })
 
     eventResizeHandler()
+
+    return () => {
+      window.removeEventListener('resize', eventResizeHandler)
+      unsubscribeTheme()
+      stage.destroy()
+    }
   })
 
   $: renderText?.(txtArr)
 </script>
 
 <div in:fly={{ y: -5 }} id="canvasParent" class="w-full flex items-center justify-center">
-  <div id="aerPicture{idx}" class="border-2 border-teal-800 dark:border-teal-200 rounded-2xl p-2" />
+  <div
+    id="aerPicture{idx}"
+    class="border-2 border-teal-800 dark:border-teal-200 rounded-2xl p-2"
+  ></div>
 </div>

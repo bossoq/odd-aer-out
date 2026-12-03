@@ -1,9 +1,9 @@
 <script lang="ts">
-  import Canvas from '$lib/components/Canvas.svelte'
+  import Canvas from '#lib/components/Canvas.svelte'
   import { fade } from 'svelte/transition'
-  import { howtoModalViewed } from '$lib/store'
-  import { clickOutside } from '$lib/clickOutside'
-  import { handleHowToClass } from '$lib/handleModal'
+  import { howtoModalViewed } from '#lib/store.ts'
+  import { clickOutside } from '#lib/clickOutside.ts'
+  import { handleHowToClass } from '#lib/handleModal.ts'
 </script>
 
 <div
@@ -23,12 +23,13 @@
         use:clickOutside
         on:click_outside={(e) => handleHowToClass(e, $howtoModalViewed, true)}
       >
-        <p
+        <button
+          type="button"
           class="absolute my-2 mx-3 sm:my-3 sm:mx-4 right-0 top-0 text-white cursor-pointer text-black dark:text-white"
           on:click={(e) => handleHowToClass(e, $howtoModalViewed)}
         >
           x
-        </p>
+        </button>
         <div class="bg-white px-4 pt-2 pb-4 sm:pt-5 sm:p-6 sm:pb-4 dark:bg-slate-800">
           <div class="sm:flex sm:items-start">
             <div class="w-full mt-3 text-center sm:mt-0 sm:mx-4 sm:text-left dark:text-white">
@@ -37,8 +38,8 @@
               </h3>
               <div class="mt-2">
                 <p class="text-sm text-gray-500 dark:text-gray-300">
-                  เหมือนกับเล่นเกมจับผิด (Odd One Out) แต่เปลี่ยนจากภาพ มาเป็นหาสระ "แ"
-                  ที่ซ่อนตัวอยู่ในสระ "เ" ภายในระยะเวลาที่กำหนด (30, 45, 60 วินาที)
+                  เหมือนกับเล่นเกมจับผิด (Odd One Out) แต่เปลี่ยนจากภาพ มาเป็นหาสระ "แ" ที่ซ่อนตัวอยู่ในสระ "เ"
+                  ภายในระยะเวลาที่กำหนด (30, 45, 60 วินาที)
                 </p>
               </div>
               <hr class="my-2" />
@@ -75,8 +76,7 @@
                 >
                   <p>
                     หากคลิ๊กสระ <span class="font-bold">"แ"</span> (ตำแหน่งที่ 2) ซึ่งถูกต้อง สระ
-                    <span class="font-bold">"แ"</span> ตำแหน่งที่ 2 จะเปลี่ยนเป็นสีเขียว และได้รับ 1
-                    คะแนน
+                    <span class="font-bold">"แ"</span> ตำแหน่งที่ 2 จะเปลี่ยนเป็นสีเขียว และได้รับ 1 คะแนน
                   </p>
                 </div>
                 <div class="flex flex-col mt-1 w-full justify-center items-center text-left">
@@ -112,8 +112,8 @@
                   <p>
                     หากคลิ๊กสระ <span class="font-bold">"เ"</span> (ตำแหน่งที่ 2) ซึ่งไม่ถูกต้อง สระ
                     <span class="font-bold">"เ"</span> ตำแหน่งที่ 2 จะเปลี่ยนเป็นสีส้ม และสระ
-                    <span class="font-bold">"แ"</span> ตำแหน่งที่ 8 จะเปลี่ยนเป็นสีเขียว (เฉลยคำตอบ)
-                    และจะถูกหัก 1 คะแนน
+                    <span class="font-bold">"แ"</span> ตำแหน่งที่ 8 จะเปลี่ยนเป็นสีเขียว (เฉลยคำตอบ) และจะถูกหัก
+                    1 คะแนน
                   </p>
                   <p class="font-bold text-center mt-2">
                     * หากคะแนน = 0 อยู่ จะไม่ถูกหักคะแนน (ไม่มีการติดลบคะแนน) *
