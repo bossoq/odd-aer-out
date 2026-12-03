@@ -115,11 +115,11 @@ To get a local copy up and running follow these simple steps.
 
 The site is fully prerendered with `@sveltejs/adapter-static`. Pages settings:
 
-| Setting | Value |
-| --- | --- |
-| Build command | `yarn build` |
-| Build output directory | `build` |
-| Node version | read from `.nvmrc` / `.node-version` (or set env `NODE_VERSION=26`) |
+| Setting                | Value                                                               |
+| ---------------------- | ------------------------------------------------------------------- |
+| Build command          | `yarn build`                                                        |
+| Build output directory | `build`                                                             |
+| Node version           | read from `.nvmrc` / `.node-version` (or set env `NODE_VERSION=26`) |
 
 <!-- ROADMAP -->
 
