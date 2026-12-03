@@ -1,19 +1,19 @@
 <script lang="ts">
   import { onMount, onDestroy } from 'svelte'
   import { fly } from 'svelte/transition'
-  import Canvas from '$lib/components/Canvas.svelte'
-  import Countdown from '$lib/components/Countdown.svelte'
-  import { score, timer, howtoModalViewed } from '$lib/store'
-  import { handleHowToClass } from '$lib/handleModal'
-  import { randStringGenerator, scoreHandler, resetScore } from '$lib/gameMechanics'
+  import Canvas from '#lib/components/Canvas.svelte'
+  import Countdown from '#lib/components/Countdown.svelte'
+  import { score, timer, howtoModalViewed } from '#lib/store.ts'
+  import { handleHowToClass } from '#lib/handleModal.ts'
+  import { randStringGenerator, scoreHandler, resetScore } from '#lib/gameMechanics.ts'
 
   const timerArr = [30, 45, 60, 1800]
   let titleInterval = null
-  $: aerTitle = 'แ'
-  $: classTitle1 =
+  let aerTitle = 'แ'
+  let classTitle1 =
     'bg-white dark:bg-black text-teal-800 dark:text-teal-200 w-12 h-12 sm:w-20 sm:h-20 px-4 py-2 rounded-xl sm:rounded-2xl text-center'
-  $: classTitle2 = 'w-12 h-12 sm:w-20 sm:h-20 px-4 py-2 rounded-xl sm:rounded-2xl text-center'
-  $: classTitle3 =
+  let classTitle2 = 'w-12 h-12 sm:w-20 sm:h-20 px-4 py-2 rounded-xl sm:rounded-2xl text-center'
+  let classTitle3 =
     'bg-teal-200 dark:bg-teal-800 text-slate-600 dark:text-white w-12 h-12 sm:w-20 sm:h-20 px-4 py-2 rounded-xl sm:rounded-2xl text-center'
   const classTitleConst =
     'text-slate-600 dark:text-white w-12 h-12 sm:w-20 sm:h-20 px-4 py-2 rounded-xl sm:rounded-2xl text-center'
@@ -28,10 +28,10 @@
   let classTitle3Switch = ['bg-amber-200 dark:bg-amber-800', 'bg-teal-200 dark:bg-teal-800']
   let aer = ['เเ', 'แ']
 
-  $: txtArr = randStringGenerator(16)
-  $: played = false
-  $: timeup = true
-  $: copied = false
+  let txtArr = randStringGenerator(16)
+  let played = false
+  let timeup = true
+  let copied = false
 
   const handleRandom = () => {
     txtArr = randStringGenerator(16)
@@ -131,7 +131,7 @@
     <span class={classTitle2}>U</span>
     <span class={classTitle2}>T</span>
   </h1>
-  <span class="my-4" />
+  <span class="my-4"></span>
   {#if played}
     <div class="relative top-24 flex flex-col justify-center items-center">
       <div
@@ -176,8 +176,10 @@
         >
           <button
             class="w-full text-teal-800 dark:text-teal-200 border-4 border-teal-800 dark:border-teal-200 rounded-2xl mt-1 p-4 font-medium uppercase"
-            on:click={handleRestart}>Restart</button
+            on:click={handleRestart}
           >
+            Restart
+          </button>
           <button
             class="w-full text-teal-800 dark:text-teal-200 border-4 border-teal-800 dark:border-teal-200 rounded-2xl mt-1 p-4 font-medium uppercase"
             on:click={handleCopy}
@@ -190,8 +192,10 @@
           </button>
           <button
             class="w-full text-teal-800 dark:text-teal-200 border-4 border-teal-800 dark:border-teal-200 rounded-2xl mt-1 p-4 font-medium uppercase"
-            on:click={handleReset}>Main Menu</button
+            on:click={handleReset}
           >
+            Main Menu
+          </button>
         </div>
       {/if}
     </div>

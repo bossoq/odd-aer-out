@@ -27,13 +27,7 @@
   {#if gtagId}
     <!-- Global site tag (gtag.js) - Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id={gtagId}"></script>
-    <script>
-      window.dataLayer = window.dataLayer || []
-      function gtag() {
-        dataLayer.push(arguments)
-      }
-      gtag('js', new Date())
-      gtag('config', { gtagId })
-    </script>
+    <!-- eslint-disable-next-line svelte/no-at-html-tags -- static inline gtag bootstrap, no user input -->
+    {@html `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config',${JSON.stringify(gtagId)});</script>`}
   {/if}
 </svelte:head>

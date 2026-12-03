@@ -1,4 +1,4 @@
-import { aerAns, score } from '$lib/store'
+import { aerAns, score } from '#lib/store.ts'
 
 export const randStringGenerator = (length: number): string[] => {
   const txtArr: string[] = []

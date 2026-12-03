@@ -3,7 +3,7 @@
   import { tweened } from 'svelte/motion'
   import { linear as easing } from 'svelte/easing'
   import { fly } from 'svelte/transition'
-  import { timer } from '$lib/store'
+  import { timer } from '#lib/store.ts'
 
   const dispatch = createEventDispatcher()
 

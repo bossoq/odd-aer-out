@@ -1,8 +1,8 @@
 <script lang="ts">
   import { fade } from 'svelte/transition'
-  import { modalViewed } from '$lib/store'
-  import { clickOutside } from '$lib/clickOutside'
-  import { handleModalClass } from '$lib/handleModal'
+  import { modalViewed } from '#lib/store.ts'
+  import { clickOutside } from '#lib/clickOutside.ts'
+  import { handleModalClass } from '#lib/handleModal.ts'
 </script>
 
 <div
@@ -22,12 +22,13 @@
         use:clickOutside
         on:click_outside={(e) => handleModalClass(e, $modalViewed, true)}
       >
-        <p
+        <button
+          type="button"
           class="absolute my-2 mx-3 sm:my-3 sm:mx-4 right-0 top-0 text-white cursor-pointer text-black dark:text-white"
           on:click={(e) => handleModalClass(e, $modalViewed)}
         >
           x
-        </p>
+        </button>
         <div class="bg-white px-4 pt-2 pb-4 sm:pt-5 sm:p-6 sm:pb-4 dark:bg-slate-800">
           <div class="sm:flex sm:items-start">
             <div class="w-full mt-3 text-center sm:mt-0 sm:mx-4 sm:text-left dark:text-white">
@@ -36,8 +37,8 @@
               </h3>
               <div class="mt-2">
                 <p class="text-sm text-gray-500 dark:text-gray-300">
-                  จากกระแสถกเถียงว่าการเขียนสระ "แ" แบบไหนถึงจะถูก ระหว่าง "เเ" กับ "แ"
-                  เราเลยสร้างเกมง่ายๆ ให้หาสระ "แ" ท่ามกลางสระ "เ" ให้เจอ
+                  จากกระแสถกเถียงว่าการเขียนสระ "แ" แบบไหนถึงจะถูก ระหว่าง "เเ" กับ "แ" เราเลยสร้างเกมง่ายๆ
+                  ให้หาสระ "แ" ท่ามกลางสระ "เ" ให้เจอ
                 </p>
               </div>
               <hr class="my-2" />
