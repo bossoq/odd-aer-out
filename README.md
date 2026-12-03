@@ -119,7 +119,7 @@ The site is fully prerendered with `@sveltejs/adapter-static`. Pages settings:
 | --- | --- |
 | Build command | `yarn build` |
 | Build output directory | `build` |
-| Node version | read from `.node-version` (or set env `NODE_VERSION=26`) |
+| Node version | read from `.nvmrc` / `.node-version` (or set env `NODE_VERSION=26`) |
 
 <!-- ROADMAP -->
 
