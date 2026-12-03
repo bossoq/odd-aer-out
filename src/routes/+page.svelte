@@ -7,7 +7,7 @@
   import { handleHowToClass } from '#lib/handleModal.ts'
   import { randStringGenerator, scoreHandler, resetScore } from '#lib/gameMechanics.ts'
 
-  const timerArr = [30, 45, 60, 1800]
+  const timerArr = [30, 45, 60]
   let titleInterval = null
   let aerTitle = 'แ'
   let classTitle1 =
@@ -168,7 +168,6 @@
           on:true={() => scoreHandler(true)}
           on:false={() => scoreHandler(false)}
           {txtArr}
-          idx={0}
         />
       {:else}
         <div
