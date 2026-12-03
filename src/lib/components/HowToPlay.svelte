@@ -66,7 +66,7 @@
                         'เ',
                         'เ'
                       ]}
-                      idx={0}
+                      interactive={false}
                       highlightAns={1}
                     />
                   </div>
@@ -100,7 +100,7 @@
                         'เ',
                         'เ'
                       ]}
-                      idx={1}
+                      interactive={false}
                       highlightAns={7}
                       highlightWrong={1}
                     />

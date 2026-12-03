@@ -44,6 +44,18 @@
               <hr class="my-2" />
               <div class="mt-2">
                 <h3 class="text-base font-medium underline">Changelog</h3>
+                <h4 class="text-sm font-medium text-left mt-2">v1.2.0</h4>
+                <div class="flex flex-col mt-1 w-full justify-between text-left">
+                  <p class="text-sm text-gray-500 dark:text-gray-300">Fairer Game ⚖️</p>
+                  <div class="text-sm text-gray-500 dark:text-gray-300">
+                    <ul class="list-disc pl-4">
+                      <li>Fix multiple scores from fast repeated clicks</li>
+                      <li>"แ" now appears equally often in every position</li>
+                      <li>Remove 30 minutes mode</li>
+                      <li>Upgrade to latest Svelte & Node</li>
+                    </ul>
+                  </div>
+                </div>
                 <h4 class="text-sm font-medium text-left mt-2">v1.1.1</h4>
                 <div class="flex flex-col mt-1 w-full justify-between text-left">
                   <p class="text-sm text-gray-500 dark:text-gray-300">Bugs Fixed 💪🏻</p>
