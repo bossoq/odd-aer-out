@@ -5,6 +5,14 @@ updates:
     schedule:
       interval: weekly
     open-pull-requests-limit: 10
+    ignore:
+      # TypeScript 7 (native Go compiler) drops the JS compiler API that
+      # SvelteKit needs to load vite.config.ts. Stay on 6.x until supported.
+      - dependency-name: 'typescript'
+        update-types: ['version-update:semver-major']
+      # Tailwind 4 needs a manual config/PostCSS migration.
+      - dependency-name: 'tailwindcss'
+        update-types: ['version-update:semver-major']
     groups:
       svelte:
         patterns:
