@@ -1022,10 +1022,10 @@ known-css-properties@^0.37.0:
   resolved "https://registry.yarnpkg.com/known-css-properties/-/known-css-properties-0.37.0.tgz#10ebe49b9dbb6638860ff8a002fb65a053f4aec5"
   integrity sha512-JCDrsP4Z1Sb9JwG0aJ8Eo2r7k4Ou5MwmThS/6lcIe1ICyb7UBJKGRIUUdqc2ASdE/42lgz6zFUnzAIhtXnBVrQ==
 
-konva@^10.12.0:
-  version "10.12.0"
-  resolved "https://registry.yarnpkg.com/konva/-/konva-10.12.0.tgz#ff779f41c5f16df3a1bfad938c4df4052865e4ab"
-  integrity sha512-fpiXwisFo5IV1Q7JyR18E8nWZbNiyFMNtYsk9cp4NrCbxT7FuzstzVjMBE072OyD1uwsuOvqBvHmO+G9la35Iw==
+konva@^10.13.0:
+  version "10.13.0"
+  resolved "https://registry.yarnpkg.com/konva/-/konva-10.13.0.tgz#9bd51cfeb9bbb19d2aceb6255386081319029956"
+  integrity sha512-PnEuosEJ+zg+/F/M7tP0r4y2ytk1r04qm212YqQXV21nuSc7HL8OuMx1GsGYOH3vtR/+w0fSnnmIt1TPmbhMVA==
 
 levn@^0.4.1:
   version "0.4.1"

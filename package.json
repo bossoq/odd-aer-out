@@ -23,7 +23,7 @@
     "format": "prettier --write ."
   },
   "dependencies": {
-    "konva": "^10.12.0"
+    "konva": "^10.13.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
