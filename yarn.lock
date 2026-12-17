@@ -294,25 +294,25 @@
   resolved "https://registry.yarnpkg.com/@sveltejs/adapter-static/-/adapter-static-4.0.1.tgz#1e0db2d52d22881a0d64252345766f1c0bf91a87"
   integrity sha512-svOU1OcBiJ9Kn1cdxHDmJIsBy1/iQe9STPvUFkO2/iinxPFS7r8fc9TiCaWWUgbrE+7ox6Bt4MURv3RPi7sunQ==
 
-"@sveltejs/kit@^3.4.1":
-  version "3.4.1"
-  resolved "https://registry.yarnpkg.com/@sveltejs/kit/-/kit-3.4.1.tgz#0482bae67f24ba4b42fef29359b14f4cce83b0eb"
-  integrity sha512-AQwy6NVRJYPuMJdz27jehqD8o2u1wn3nyMV0+RqiZuLNSHqVkihfoHcjzI2295CUiAVJL8I1mK1bJxTWtTX1kg==
+"@sveltejs/kit@^3.5.2":
+  version "3.5.2"
+  resolved "https://registry.yarnpkg.com/@sveltejs/kit/-/kit-3.5.2.tgz#5f2dfef6302bf0e4de04e28c4a74d63b0e1c10ef"
+  integrity sha512-NOUA60hur0QRbMbIRtBklUuhm6X4h3xi206E675OEiShd6X1rQvBgvmJm8ERpkV/DMt4hTGdqPgMklPAaH0gjw==
   dependencies:
     "@jridgewell/trace-mapping" "^0.3.31"
     "@rolldown/pluginutils" "^1.0.1"
     "@standard-schema/spec" "^1.1.0"
     cookie "^2.0.1"
-    devalue "^5.9.4"
+    devalue "^6.0.4"
     esm-env "^1.2.2"
     magic-string "^1.2.3"
     mrmime "^2.0.1"
     sirv "^3.0.2"
 
-"@sveltejs/load-config@^0.2.3":
-  version "0.2.3"
-  resolved "https://registry.yarnpkg.com/@sveltejs/load-config/-/load-config-0.2.3.tgz#5f54c7153d287a1b5f2e0a69fb7f10e91ba95d81"
-  integrity sha512-VT3qmUb8pRV2QrZjd8iAmtg8lf4W0TIjZbvXtz5MKei/q96teWZgGJyyidJzOjzZzvdq616eSRVeMYIQChUTAQ==
+"@sveltejs/load-config@^0.2.4":
+  version "0.2.4"
+  resolved "https://registry.yarnpkg.com/@sveltejs/load-config/-/load-config-0.2.4.tgz#9f94d5ea5464df7c070d35343c988d703c39db6b"
+  integrity sha512-7DhNT+Yc8xTaWsMpTRokkpr1WBuI/LGK2EI+s5m2f/5YkfP2IhRP6e6fzf3Q5CeuwFmBD64rNWxPPVdtCpcybQ==
 
 "@sveltejs/vite-plugin-svelte@^7.3.3":
   version "7.3.3"
@@ -615,11 +615,6 @@ detect-libc@^2.0.3:
   version "2.1.2"
   resolved "https://registry.yarnpkg.com/detect-libc/-/detect-libc-2.1.2.tgz#689c5dcdc1900ef5583a4cb9f6d7b473742074ad"
   integrity sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==
-
-devalue@^5.9.4:
-  version "5.9.4"
-  resolved "https://registry.yarnpkg.com/devalue/-/devalue-5.9.4.tgz#f6ccb639568f50233936c8c48b92a690cfb22c34"
-  integrity sha512-sPAT4pztbu6586/hrhOnMKS17IJrvg12mXiSPSS3W5qDeN2RGgvZ0diZCm31dBbnevfVmujNO3IM2wrS4Y2Rhg==
 
 devalue@^6.0.4:
   version "6.0.4"
@@ -1524,13 +1519,13 @@ supports-preserve-symlinks-flag@^1.0.0:
   resolved "https://registry.yarnpkg.com/supports-preserve-symlinks-flag/-/supports-preserve-symlinks-flag-1.0.0.tgz#6eda4bd344a3c94aea376d4cc31bc77311039e09"
   integrity sha512-ot0WnXS9fgdkgIcePe6RHNk1WA8+muPa6cSjeR3V8K27q9BB1rTE3R1p7Hv0z1ZyAc8s6Vvv8DIyWf681MAt0w==
 
-svelte-check@^4.7.9:
-  version "4.7.9"
-  resolved "https://registry.yarnpkg.com/svelte-check/-/svelte-check-4.7.9.tgz#89873c3012a176742a137f9e7dffaa0655150fa5"
-  integrity sha512-hr1mKIZOdY9JSBt1KC7GoWMJbZr6x95wzdFxMOObACSf+Z8tBEr6dp+xpPuAQm3/YwTXQULUVMKDyyWqR7aPBw==
+svelte-check@^4.8.0:
+  version "4.8.0"
+  resolved "https://registry.yarnpkg.com/svelte-check/-/svelte-check-4.8.0.tgz#291f9f944fda186cd66ef44a6cc8e09ba772752e"
+  integrity sha512-ODLTE5asl7FuWP3C6pKnsYCaf+oGia/aMTVTFFH4prVHU+CKjKTNekdailb4ct8GWjMJJmacVEmyp7G59NaHdg==
   dependencies:
     "@jridgewell/trace-mapping" "^0.3.25"
-    "@sveltejs/load-config" "^0.2.3"
+    "@sveltejs/load-config" "^0.2.4"
     chokidar "^4.0.1"
     fdir "^6.2.0"
     picocolors "^1.0.0"
@@ -1549,10 +1544,10 @@ svelte-eslint-parser@^1.10.1:
     postcss-selector-parser "^7.0.0"
     semver "^7.7.2"
 
-svelte@^5.60.0:
-  version "5.60.0"
-  resolved "https://registry.yarnpkg.com/svelte/-/svelte-5.60.0.tgz#6a3de3c37e50bb1ebc74c2778a0f40ed6f1759c0"
-  integrity sha512-bDTfmx+ShVS/q+spRLZ5DEHGzdOivIMlWzapnDO/SonFmL5QhRPhs6E/RsnkIyjLYwFCctXlre0uFLFUQGoKmQ==
+svelte@^5.61.0:
+  version "5.61.0"
+  resolved "https://registry.yarnpkg.com/svelte/-/svelte-5.61.0.tgz#23739a20dfa9ca0ae9ad0ef3145c502284a03cf1"
+  integrity sha512-XRrFBqxmxrG3E/XYjxjq0fplc+fjIS//mR6+3jJqybxWoClOMQ+zmByv/j1nY5oLwLfTvZCzBjbMCDLq5wdNUA==
   dependencies:
     "@jridgewell/remapping" "^2.3.5"
     "@jridgewell/sourcemap-codec" "^1.6.0"
